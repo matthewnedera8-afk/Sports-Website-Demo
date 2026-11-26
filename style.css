@@ -1,0 +1,283 @@
+
+/* GENERAL DESIGN */
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f0f4f8;
+    color: #263238;
+}
+
+/* HEADER WITH BACKGROUND IMAGE */
+header {
+    background:
+        linear-gradient(
+            rgba(8, 47, 73, 0.75),
+            rgba(8, 47, 73, 0.75)
+        ),
+        url("bg.jpeg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    color: white;
+    padding: 100px 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+header h2 {
+    color: #ffb347;
+    margin-top: 0;
+}
+
+header p {
+    max-width: 650px;
+    margin: 20px auto;
+    line-height: 1.7;
+}
+
+/* NAVIGATION */
+nav {
+    background-color: #ffffff;
+    padding: 18px;
+    text-align: center;
+    box-shadow: 0 3px 10px #00000015;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+nav a {
+    color: #126e9b;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 12px;
+}
+
+nav a:hover {
+    color: #f28c28;
+}
+
+/* SECTIONS */
+section {
+    max-width: 1100px;
+    margin: 35px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px #00000010;
+}
+
+section h2 {
+    color: #126e9b;
+    border-left: 6px solid #ff9f1c;
+    padding-left: 15px;
+}
+
+/* SPORTS SECTION */
+#sports {
+    background-color: #f0f4f8;
+    box-shadow: none;
+}
+
+.sports-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.sport-card {
+    background-color: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px #00000015;
+    transition: 0.3s;
+}
+
+.sport-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px #00000025;
+}
+
+/* SPORT IMAGE */
+.sport-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+/* SPORT TEXT BACKGROUND */
+.sport-content {
+    padding: 20px;
+    color: white;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+    min-height: 220px;
+}
+
+.sport-content h3 {
+    color: white;
+    margin-top: 0;
+}
+
+.sport-content p {
+    line-height: 1.6;
+}
+
+/* DARK OVERLAY FOR READABLE TEXT */
+.sport-content {
+    background-blend-mode: normal;
+}
+
+/* FOOTBALL */
+.football-bg {
+    background-image:
+        linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
+        url("paris-2024-olympics-soccer.jpg");
+}
+
+/* BASKETBALL */
+.basketball-bg {
+    background-image:
+        linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
+        url("choosing-a-basketball-what-size-material-type-is-best-for-you.jpg");
+}
+
+/* CRICKET */
+.cricket-bg {
+    background-image:
+        linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
+        url("cricket-ball-and-bat-on-grass-photo.jpg");
+}
+
+/* TENNIS */
+.tennis-bg {
+    background-image:
+        linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
+        url("What-are-the-benefits-of-Tennis-for-children-1200x900.jpg");
+}
+
+/* VOLLEYBALL */
+.volleyball-bg {
+    background-image:
+        linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
+        url("volleyball-blue-with-yellow-color-ball-on-the-playground-volleyball-cover-red-ball-game-photo.jpg");
+}
+
+/* BASEBALL */
+.baseball-bg {
+    background-image:
+        linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
+        url("844016022.jpg");
+}
+
+/* TABLE TENNIS */
+.tabletennis-bg {
+    background-image:
+        linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
+        url("Table-Tennis-4-1030x687.jpg");
+}
+
+/* BADMINTON */
+.badminton-bg {
+    background-image:
+        linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
+        url("badminton-1428046_1793430515_7551.jpg");
+}
+
+/* RUGBY */
+.rugby-bg {
+    background-image:
+        linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
+        url("american-rugby-ball-on-the-grass-in-the-stadium-i187051.jpg");
+}
+
+/* GOLF */
+.golf-bg {
+    background-image:
+        linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
+        url("Golf_ball_resting_near_fairway_wood.jpg");
+}
+
+/* LIFESTYLE TEXT */
+.lifestyle {
+    background-color: rgba(0, 0, 0, 0.55);
+    padding: 12px;
+    border-radius: 8px;
+    color: white;
+}
+
+/* LISTS */
+ul, ol {
+    line-height: 2;
+}
+
+#benefits li {
+    padding: 5px;
+}
+
+#tips li {
+    padding: 5px;
+}
+
+/* HIGHLIGHT SECTION */
+.highlight {
+    background: linear-gradient(135deg, #126e9b, #082f49);
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+    border-radius: 15px;
+}
+
+.highlight h2 {
+    color: #ffb347;
+    border: none;
+    padding: 0;
+}
+
+/* FOOTER */
+footer {
+    background-color: #082f49;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+}
+
+footer p {
+    margin: 8px;
+}
+
+/* RESPONSIVE DESIGN */
+@media screen and (max-width: 700px) {
+
+    header h1 {
+        font-size: 30px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    section {
+        margin: 15px;
+        padding: 20px;
+    }
+
+    .sports-container {
+        grid-template-columns: 1fr;
+    }
+
+    .sport-card img {
+        height: 200px;
+    }
+}
